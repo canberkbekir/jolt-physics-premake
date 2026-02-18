@@ -1,32 +1,14 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+.cache/
+.clangd/
+.fleet/
+.idea/
+.vs
+.vscode
+.DS_Store
+/profile_chart_*.html
+/stats*.html
+/snapshot.bin
+/*.jor
+/detlog.txt
+/Assets/Shaders/VK/*.spv
+/Assets/Shaders/MTL/*.metallib
